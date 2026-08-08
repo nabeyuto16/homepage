@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/first.js" defer></script>
+</head>
+<body>
+  
+    <div id="loading">
+        <p>Loading...</p>
+        <div id="loading-screen"></div>
+    </div>
+
+    <header>
+      <h1>
+        <a href="index.html" class="logo">
+          <img src="images/Firefly.png" alt="homepageのロゴ">
+        </a>
+      </h1>
+      <nav>
+        <ul>
+          <li><a href="index.html#schedule">年間スケジュール</a></li>
+          <li><a href="index.html#activity">部活動</a></li>
+          <li><a href="index.html#traffic">交通アクセス</a></li>
+          <li><a href="index.html#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="lower-main">
+      <div class="lower-heading-group">
+        <h2>お問い合わせフォーム</h2>
+      </div>
+      <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+        <input type="hidden" name="accessKey" value="sf_e6cb646ec815330263f75a46">
+        <input type="hidden" name="redirectTo" value="http://T126076.github.io/homepage/index.html">
+        <div class="form-item">
+          <label>お名前</label>
+          <input type="text" name="name">          
+        </div>
+        <div class="form-item">
+          <label>メールアドレス</label>
+          <input type="email" name="email">
+        </div>
+        <div class="form-item">
+          <label>お問い合わせ内容</label>
+          <textarea rows="4" name="message"></textarea>
+        </div>
+        <div class="form-item">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <nav>
+        <ul>
+          <li><a href="index.html#schedule">年間スケジュール</a></li>
+          <li><a href="index.html#activity">部活動</a></li>
+          <li><a href="index.html#traffic">交通アクセス</a></li>
+          <li><a href="index.html#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+</body>
+</html>
